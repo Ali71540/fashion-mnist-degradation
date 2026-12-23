@@ -1,0 +1,7 @@
+data/*
+!data/.gitkeep
+checkpoints/
+__pycache__/
+.venv/
+.idea/*
+!.idea/runConfigurations/
