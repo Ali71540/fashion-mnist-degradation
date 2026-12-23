@@ -1,1 +1,1 @@
-# fashion-mnist-degradation
+# Fashion-Mnist-Degradation AI Project
